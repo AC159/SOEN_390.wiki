@@ -8,7 +8,7 @@
 
 ### Risk Assessment & Risk Management Plan
 
-### UI prototypes for Sprint #2 user stories
+### UI prototypes
 
 ### Testing Plan
 
