@@ -10,7 +10,7 @@
 
 ### Use Case Analysis
 
-![Use Case Diagram](https://imgur.com/a/idTcvGT)
+![Use Case Diagram](https://imgur.com/a/idTcvGT.png)
 
 ## Risk Assessment & Risk Management Plan
 
