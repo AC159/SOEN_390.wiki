@@ -6,6 +6,12 @@
 
 ## Software Architecture Document
 
+### Domain Model Analysis
+
+### Use Case Analysis
+
+![Use Case Diagram](https://imgur.com/a/idTcvGT)
+
 ## Risk Assessment & Risk Management Plan
 
 ### Version History
